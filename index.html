@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#eef3f8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
+    <title>Fluent Clock</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="clock-card" aria-label="Fluent clock">
+      <p class="eyebrow">Local time</p>
+      <svg class="clock-face" viewBox="0 0 240 240" role="img" aria-labelledby="clock-title">
+        <title id="clock-title">Analog clock</title>
+        <circle class="face" cx="120" cy="120" r="112"></circle>
+        <g id="tick-marks" class="tick-marks"></g>
+        <g id="hour-hand" class="hand hour-hand">
+          <line x1="120" y1="132" x2="120" y2="68"></line>
+        </g>
+        <g id="minute-hand" class="hand minute-hand">
+          <line x1="120" y1="134" x2="120" y2="44"></line>
+        </g>
+        <g id="second-hand" class="hand second-hand">
+          <line x1="120" y1="140" x2="120" y2="34"></line>
+        </g>
+        <circle class="center-pin" cx="120" cy="120" r="7"></circle>
+        <circle class="center-dot" cx="120" cy="120" r="2.5"></circle>
+      </svg>
+      <div class="readout">
+        <time id="digital-time" class="digital-time">--:--:--</time>
+        <p id="date-label" class="date-label"></p>
+      </div>
+      <noscript>
+        <p class="date-label">Enable JavaScript to view the clock.</p>
+      </noscript>
+    </main>
+  </body>
+</html>
